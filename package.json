@@ -40,7 +40,7 @@
     "react-router-dom": "^4.2.2",
     "react-stripe-elements": "^2.0.0",
     "sequelize": "^4.37.8",
-    "socket.io": "^2.1.1",
+    "socket.io": "^4.8.4",
     "socket.io-client": "^2.1.1",
     "stripe": "^6.1.0",
     "webpack": "^3.11.0"
